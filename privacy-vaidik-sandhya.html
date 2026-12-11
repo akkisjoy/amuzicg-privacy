@@ -54,56 +54,64 @@
 <div class="hero">
   <div class="om">ॐ</div>
   <h1>Privacy Policy — Arya Satsang Vidhi</h1>
-  <p class="muted">App: Arya Satsang Vidhi (<code>amuzicg.vaidiksandhya</code>) &bull; Effective: 24 September 2026 &bull; Contact: <a href="mailto:amuzicg@gmail.com">amuzicg@gmail.com</a></p>
+  <p class="muted">App: Arya Satsang Vidhi (<code>amuzicg.vaidiksandhya</code>) &bull; Effective: 11 December 2026 &bull; Contact: <a href="mailto:amuzicg@gmail.com">amuzicg@gmail.com</a></p>
 </div>
 
 <div class="card">
-<p>Arya Satsang Vidhi is a devotional app providing Vedic Sandhya mantras, Hawan audio, Swastivachan, Shantikaranam, Pravachan audio, Satyarth Prakash, Bhajans, and Live/Online Radio streaming. Everything is bundled inside the app for offline local playback or streamed on demand — no user registration or account creation is required, no third-party ads are displayed, and we never sell or share your data.</p>
+<p>Arya Satsang Vidhi is a devotional app providing Vedic Sandhya mantras, Hawan audio, Swastivachan, Shantikaranam, Pravachan audio, Satyarth Prakash, Bhajans, Live Video and Online Radio. The Sandhya mantras are bundled inside the app for offline use; other content is streamed or downloaded on demand. No registration or account is required, no ads are displayed, and we never sell your data.</p>
 </div>
 
 <div class="card">
 <h2>1. Data We Collect</h2>
-<p><strong>We collect no personal data and operate no remote user data collection servers.</strong> All app settings and progress stay strictly on your device:</p>
+<p><strong>We do not collect your name, email address, contacts, location or any account information.</strong> The app does handle the following:</p>
 <ul>
-<li><strong>On-device preferences &amp; progress:</strong> Your chosen app language (Hindi/English), text size preferences, ambient video toggle, and playback progress (such as resume positions for Pravachans) are stored locally using DataStore/SharedPreferences. This data never leaves your device.</li>
-<li><strong>No tracking:</strong> No analytics SDKs, advertising IDs, user behavior tracking, or data-collection tools are embedded in this application.</li>
+<li><strong>On-device preferences &amp; progress:</strong> Your chosen language (Hindi/English), text size, Hawan options, Satyarth Prakash reading position and bookmarks, and Pravachan resume positions are stored locally using DataStore/SharedPreferences. This data never leaves your device.</li>
+<li><strong>Crash reports (Firebase Crashlytics):</strong> If the app crashes or hits a serious error, a crash report is sent to Firebase Crashlytics, a Google service. A report contains technical details only: the error and where in the code it happened, device model, Android version, app version, free memory/storage at the time, and a random installation identifier created by Crashlytics. We use these reports only to find and fix bugs.</li>
+<li><strong>Push notifications (Firebase Cloud Messaging):</strong> To receive announcements (for example new bhajans, pravachans or satsang news), the app registers with Firebase Cloud Messaging, a Google service, which gives the app a random device token and installation identifier. We use them only to deliver notifications. Messages are sent to all users of the app, not targeted at individuals.</li>
+<li><strong>No analytics or advertising:</strong> No analytics SDK, advertising ID, or behavioural tracking is used, and no listening history is recorded.</li>
 </ul>
 </div>
 
 <div class="card">
 <h2>2. Audio, Media Playback &amp; Streaming</h2>
-<p>All core audio mantras and ambient visuals are embedded within the application (<code>res/raw</code> and local assets) and rendered locally by ExoPlayer. When using online radio streaming or casting features, audio is streamed securely over the internet or local network without tracking user identity or listening history.</p>
+<p>The Sandhya mantra audio is bundled within the app and played locally by ExoPlayer. Bhajans, Pravachans and the Satyarth Prakash book are downloaded or streamed from our own storage on Cloudflare R2, and the list of available content is fetched from our page on GitHub Pages. Online radio is streamed from the radio station's own server, and Live Video uses the embedded YouTube player, which is governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+<p>As with any internet connection, these servers receive your device's IP address in order to deliver the content. We do not use it to identify you or to build a listening history. Downloaded audio and books are kept on your device so they can be played offline.</p>
 </div>
 
 <div class="card">
 <h2>3. Device Permissions</h2>
 <ul>
-<li><strong>Foreground Service / Media Playback</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>): Enables continuous audio playback while the application is in the background and provides media controls in the system notification shade.</li>
-<li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): Displays the active playback control notification (Play, Pause, Previous, Next).</li>
-<li><strong>Internet / Network Access</strong> (<code>INTERNET</code>): Required solely for streaming online radio stations on-demand or casting audio to compatible devices (such as Google Cast devices) on your network.</li>
+<li><strong>Foreground Service / Media Playback</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>): Enables continuous audio playback while the app is in the background and provides media controls in the notification shade.</li>
+<li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): Shows the playback controls notification and announcements sent through Firebase Cloud Messaging. You can turn notifications off at any time in Android Settings &gt; Apps &gt; Arya Satsang Vidhi &gt; Notifications.</li>
+<li><strong>Internet / Network Access</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): Used to stream and download content, play online radio and live video, send crash reports, and receive notifications.</li>
+<li><strong>Wake lock</strong> (<code>WAKE_LOCK</code>): Keeps audio playing without interruption while the screen is off.</li>
 </ul>
-<p>No personal telemetry or user tracking is performed during audio streaming or casting sessions.</p>
 </div>
 
 <div class="card">
-<h2>4. External Links &amp; Play Store</h2>
-<p><strong>The application includes no third-party ad networks or tracking services.</strong></p>
-<p><strong>Rate / Review / Share:</strong> Tapping "Rate &amp; Review" opens the Google Play Store application using standard Android system intents. No user telemetry is attached by our application.</p>
+<h2>4. Third-Party Services</h2>
+<ul>
+<li><strong>Google Firebase</strong> (Crashlytics and Cloud Messaging), as described above. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</li>
+<li><strong>YouTube</strong> embedded player for Live Video. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+<li><strong>Cloudflare R2</strong> and <strong>GitHub Pages</strong> for hosting audio, books and the content list.</li>
+</ul>
+<p>The app includes no ad networks. <strong>Rate / Review / Share</strong> open the Google Play Store or Android's share sheet through standard system intents; we attach no tracking data.</p>
 </div>
 
 <div class="card">
-<h2>5. Data Storage &amp; Deletion</h2>
-<p>Because no user personal data is uploaded or stored on external servers, there is no server-side data to delete. Uninstalling the app or clearing application storage (Settings &gt; Apps &gt; Arya Satsang Vidhi &gt; Storage) completely resets all local settings and playback history.</p>
+<h2>5. Data Retention &amp; Deletion</h2>
+<p>Crash reports are kept by Firebase Crashlytics for up to 90 days and then deleted automatically. The notification token stops being used when you uninstall the app, and Firebase deletes inactive tokens over time. Everything stored on your device is removed when you uninstall the app or clear its storage (Settings &gt; Apps &gt; Arya Satsang Vidhi &gt; Storage).</p>
+<p>Because we don't know who you are, we cannot look up your crash reports individually. If you have any privacy request, write to us at <a href="mailto:amuzicg@gmail.com">amuzicg@gmail.com</a> and we'll help as far as we can.</p>
 </div>
 
 <div class="card">
 <h2>6. Children’s Privacy</h2>
-<p>Arya Satsang Vidhi is suitable for general audiences and children. We do not collect personal information from anyone, including children.</p>
+<p>Arya Satsang Vidhi is suitable for general audiences, including children. We do not knowingly collect personal information from anyone, including children; crash reports and notification tokens contain technical information only.</p>
 </div>
 
 <div class="card">
 <h2>7. Updates to Policy</h2>
-<p>Any revisions to this Privacy Policy will be reflected in app updates and posted on this page with an updated effective date.</p>
+<p>Any revisions to this Privacy Policy will be posted on this page with an updated effective date.</p>
 </div>
 
 <div class="card">
